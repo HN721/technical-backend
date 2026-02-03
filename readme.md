@@ -101,18 +101,3 @@ npm start
   "html": "<b>Hello from Express API</b>"
 }
 ```
-
-# 🧪 Postman Notes
-
-- Header wajib:
-
-```
-Content-Type: application/json
-
-.env tidak terbaca
-Pastikan dotenv.config() dipanggil paling atas di app.ts
-
-import dotenv from "dotenv";
-dotenv.config();
-Restart server setelah update .env
-```
